@@ -1,0 +1,51 @@
+# Generates the two GitHub stats cards used in README.md and saves them in assets/.
+# Runs when this file is saved, once a day, and whenever you press "Run workflow".
+# Note: GitHub pauses scheduled workflows in public repos after 60 days without
+# activity; if the cards stop updating, re-enable this workflow on the Actions tab.
+name: Update stats cards
+
+on:
+  push:                     # runs as soon as this file is added or edited
+    branches: [main]
+    paths:
+      - .github/workflows/update-stats.yml
+  schedule:
+    - cron: "23 2 * * *"     # daily at 02:23 UTC (05:23 Riyadh)
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&bg_color=0D1117&title_color=2E86C1&icon_color=2E86C1&text_color=C9D1D9&border_color=1F3A55&border_radius=0
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=0D1117&title_color=2E86C1&text_color=C9D1D9&border_color=1F3A55&border_radius=0
+          path: assets/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/top-langs.svg
+          git commit -m "Update stats cards" || exit 0
+          git push
