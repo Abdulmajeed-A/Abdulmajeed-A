@@ -125,7 +125,9 @@ I'm a **Data Scientist** who builds end-to-end AI projects, taking them from raw
 
 <picture><img src="assets/divider.svg" width="100%" alt=""/></picture>
 
+<!--
 <picture><img src="assets/titles/github-stats.svg" alt="GitHub Stats"/></picture>
+-->
 
 <!--
   stats.svg and top-langs.svg are generated into assets/ once a day by
@@ -140,9 +142,11 @@ I'm a **Data Scientist** who builds end-to-end AI projects, taking them from raw
 </p>
 -->
 
+<!--
 <p align="center">
   <picture><img src="https://streak-stats.demolab.com?user=abdulmajeed-a&background=0D1117&border=1F3A55&border_radius=0&stroke=1F3A55&ring=2E86C1&fire=2E86C1&currStreakLabel=2E86C1&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak"/></picture>
 </p>
+--> 
 
 <br/>
 
