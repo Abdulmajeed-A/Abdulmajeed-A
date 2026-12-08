@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="297" viewBox="0 0 396 297" role="img" aria-label="Banan: Arabic Sign Language Learning App (Tuwaiq Academy · 2026). A hand-sign classifier that recognizes 39 Arabic sign-language letters, running on-device in a mobile app that gives deaf children real-time feedback. 99% test accuracy · lightweight on-device model. MediaPipe, TensorFlow Lite, Flutter">
+<title>Banan: Arabic Sign Language Learning App (Tuwaiq Academy · 2026). A hand-sign classifier that recognizes 39 Arabic sign-language letters, running on-device in a mobile app that gives deaf children real-time feedback. 99% test accuracy · lightweight on-device model. MediaPipe, TensorFlow Lite, Flutter</title>
+<rect x=".5" y=".5" width="395" height="296" fill="#0D1117" stroke="#1F3A55"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif,'Apple Color Emoji','Segoe UI Emoji'">
+<text x="18" y="37" font-size="15" font-weight="700" fill="#E6EDF3">🤟 Banan</text>
+<svg x="362" y="24" width="16" height="16" viewBox="0 0 16 16"><path fill="#4FA3DD" d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2Zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1Z"/></svg>
+<text x="18" y="57" font-size="13" font-weight="600" fill="#4FA3DD">Arabic Sign Language Learning App</text>
+<text x="18" y="75" font-size="12" fill="#8B949E">Tuwaiq Academy · 2026</text>
+<line x1="18" y1="89.5" x2="378" y2="89.5" stroke="#1F3A55"/>
+<text x="18" y="112" font-size="13" fill="#C9D1D9">A hand-sign classifier that recognizes 39 Arabic</text>
+<text x="18" y="131.5" font-size="13" fill="#C9D1D9">sign-language letters, running on-device in a mobile app</text>
+<text x="18" y="151" font-size="13" fill="#C9D1D9">that gives deaf children real-time feedback.</text>
+<rect x="18" y="188" width="360" height="54" fill="#0F1C29"/>
+<rect x="18" y="188" width="3" height="54" fill="#2E86C1"/>
+<text x="32" y="209.7" font-size="13" fill="#C9D1D9" xml:space="preserve">🎯 <tspan font-weight="700" fill="#E6EDF3">99%</tspan> test accuracy</text>
+<text x="32" y="229.7" font-size="13" fill="#C9D1D9" xml:space="preserve">📱 lightweight on-device model</text>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" text-anchor="middle">
+<rect x="18.5" y="256.5" width="69" height="20" fill="#0F1C29" stroke="#1F3A55"/>
+<text x="53" y="270.4" fill="#8FCBF0" textLength="59.4" lengthAdjust="spacing">MediaPipe</text>
+<rect x="93.5" y="256.5" width="108" height="20" fill="#0F1C29" stroke="#1F3A55"/>
+<text x="147.5" y="270.4" fill="#8FCBF0" textLength="99.0" lengthAdjust="spacing">TensorFlow Lite</text>
+<rect x="207.5" y="256.5" width="56" height="20" fill="#0F1C29" stroke="#1F3A55"/>
+<text x="235.5" y="270.4" fill="#8FCBF0" textLength="46.2" lengthAdjust="spacing">Flutter</text>
+</g></svg>
